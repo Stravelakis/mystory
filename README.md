@@ -483,3 +483,5 @@ back, the chain works.
 [NOTICE](NOTICE), which explains in plain English what you must keep and when
 it applies. Short version: run it, change it, keep it. If you pass it on, the
 credit travels with it.
+
+Made by [Lambros Stravelakis](https://stravelakis.com/). Tool page: [My Story](https://stravelakis.com/project/my-story/).
